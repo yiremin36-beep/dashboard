@@ -180,7 +180,7 @@ def bar_chart(df, x, y, order, highlight, target, target_label, y_title, y_max):
 
 
 # ---------------------------------------------------------------- 화면
-st.set_page_config(page_title="성과 지표 대시보드", layout="wide")
+st.set_page_config(page_title="2025 매출 개선 성과 지표", layout="wide")
 
 all_orders, targets = load_data()
 
